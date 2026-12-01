@@ -1044,7 +1044,7 @@
                     "open_issues": 1,
                     "owner": "Sid2697",
                     "repo": "HOPformer",
-                    "stars": 51,
+                    "stars": 52,
                     "topics": [
                       "3d",
                       "arctic",
@@ -2085,7 +2085,7 @@
                     "open_issues": 13,
                     "owner": "EvolvingLMMs-Lab",
                     "repo": "EgoLife",
-                    "stars": 482,
+                    "stars": 481,
                     "topics": [
                       "egocentric-vision",
                       "omnimodal",
@@ -2192,7 +2192,7 @@
                     "open_issues": 5,
                     "owner": "google-deepmind",
                     "repo": "neptune",
-                    "stars": 101,
+                    "stars": 102,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T01:08:37.430Z"
@@ -2308,7 +2308,7 @@
                     "open_issues": 0,
                     "owner": "gabrielegoletto",
                     "repo": "AMEGO",
-                    "stars": 48,
+                    "stars": 49,
                     "topics": [
                       "eccv2024",
                       "egocentric-vision",
@@ -2382,31 +2382,6 @@
                 },
                 {
                   "node_type": "item",
-                  "title": "Ego2Web: A Web Agent Benchmark Grounded in Egocentric Videos",
-                  "description": "Shoubin Yu, Lei Shu, Antoine Yang, Yao Fu, Srinivas Sunkara, Maria Wang, Jindong Chen, Mohit Bansal, and Boqing Gong. In CVPR 2026. [project page] [code]",
-                  "children": [],
-                  "repo_info": {
-                    "archived": false,
-                    "description": "[CVPR 2026] Ego2Web: A Web Agent Benchmark Grounded in Egocentric Videos",
-                    "homepage": "https://ego2web.github.io/",
-                    "id": 1133328613,
-                    "language": "Python",
-                    "license": null,
-                    "last_commit": "2026-03-25T02:10:46Z",
-                    "open_issues": 0,
-                    "owner": "Yui010206",
-                    "repo": "Ego2Web",
-                    "stars": 30,
-                    "topics": [
-                      "video",
-                      "videounderstanding",
-                      "webagent"
-                    ]
-                  },
-                  "first_seen": "2026-08-29T01:08:37.430Z"
-                },
-                {
-                  "node_type": "item",
                   "title": "EgoThinker: Unveiling Egocentric Reasoning with Spatio-Temporal CoT",
                   "description": "Baoqi Pei, Yifei Huang, Jilan Xu, Yuping He, Guo Chen, Fei Wu, Yu Qiao, and Jiangmiao Pang. In NeurIPS 2025. [code]",
                   "children": [],
@@ -2423,6 +2398,31 @@
                     "repo": "EgoThinker",
                     "stars": 30,
                     "topics": []
+                  },
+                  "first_seen": "2026-08-29T01:08:37.430Z"
+                },
+                {
+                  "node_type": "item",
+                  "title": "Ego2Web: A Web Agent Benchmark Grounded in Egocentric Videos",
+                  "description": "Shoubin Yu, Lei Shu, Antoine Yang, Yao Fu, Srinivas Sunkara, Maria Wang, Jindong Chen, Mohit Bansal, and Boqing Gong. In CVPR 2026. [project page] [code]",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "[CVPR 2026] Ego2Web: A Web Agent Benchmark Grounded in Egocentric Videos",
+                    "homepage": "https://ego2web.github.io/",
+                    "id": 1133328613,
+                    "language": "Python",
+                    "license": null,
+                    "last_commit": "2026-03-25T02:10:46Z",
+                    "open_issues": 0,
+                    "owner": "Yui010206",
+                    "repo": "Ego2Web",
+                    "stars": 28,
+                    "topics": [
+                      "video",
+                      "videounderstanding",
+                      "webagent"
+                    ]
                   },
                   "first_seen": "2026-08-29T01:08:37.430Z"
                 },
@@ -2845,7 +2845,7 @@
                     "open_issues": 3,
                     "owner": "zju3dv",
                     "repo": "EgoAgent",
-                    "stars": 55,
+                    "stars": 56,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T01:08:37.430Z"
@@ -3380,7 +3380,7 @@
                     "open_issues": 13,
                     "owner": "EvolvingLMMs-Lab",
                     "repo": "EgoLife",
-                    "stars": 482,
+                    "stars": 481,
                     "topics": [
                       "egocentric-vision",
                       "omnimodal",
@@ -3518,7 +3518,7 @@
                     "open_issues": 5,
                     "owner": "google-deepmind",
                     "repo": "neptune",
-                    "stars": 101,
+                    "stars": 102,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T01:08:37.430Z"
@@ -4044,7 +4044,7 @@
                     "open_issues": 0,
                     "owner": "Yui010206",
                     "repo": "Ego2Web",
-                    "stars": 30,
+                    "stars": 28,
                     "topics": [
                       "video",
                       "videounderstanding",
@@ -4563,7 +4563,7 @@
                     "open_issues": 1,
                     "owner": "Sid2697",
                     "repo": "HOPformer",
-                    "stars": 51,
+                    "stars": 52,
                     "topics": [
                       "3d",
                       "arctic",
@@ -4593,7 +4593,7 @@
                     "open_issues": 0,
                     "owner": "gabrielegoletto",
                     "repo": "AMEGO",
-                    "stars": 48,
+                    "stars": 49,
                     "topics": [
                       "eccv2024",
                       "egocentric-vision",
@@ -5147,7 +5147,7 @@
                     "open_issues": 3,
                     "owner": "zju3dv",
                     "repo": "EgoAgent",
-                    "stars": 55,
+                    "stars": 56,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T01:08:37.430Z"
@@ -6315,7 +6315,7 @@
                 "open_issues": 13,
                 "owner": "EvolvingLMMs-Lab",
                 "repo": "EgoLife",
-                "stars": 482,
+                "stars": 481,
                 "topics": [
                   "egocentric-vision",
                   "omnimodal",
@@ -6394,7 +6394,7 @@
                 "open_issues": 13,
                 "owner": "EvolvingLMMs-Lab",
                 "repo": "EgoLife",
-                "stars": 482,
+                "stars": 481,
                 "topics": [
                   "egocentric-vision",
                   "omnimodal",
@@ -6503,7 +6503,7 @@
                 "open_issues": 5,
                 "owner": "google-deepmind",
                 "repo": "neptune",
-                "stars": 101,
+                "stars": 102,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:08:37.430Z"
@@ -6593,7 +6593,7 @@
                 "open_issues": 1,
                 "owner": "Sid2697",
                 "repo": "HOPformer",
-                "stars": 51,
+                "stars": 52,
                 "topics": [
                   "3d",
                   "arctic",
@@ -6884,7 +6884,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T23:18:54.441Z",
+    "last_updated": "2026-12-01T07:53:45.507Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of egocentric (first-person) vision and related area resources",
