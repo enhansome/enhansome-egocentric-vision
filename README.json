@@ -1346,7 +1346,7 @@
                     "open_issues": 14,
                     "owner": "owenzlz",
                     "repo": "EgoHOS",
-                    "stars": 155,
+                    "stars": 156,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T01:08:37.430Z"
@@ -1575,7 +1575,7 @@
                     "open_issues": 0,
                     "owner": "amathislab",
                     "repo": "EPFL-Smart-Kitchen",
-                    "stars": 34,
+                    "stars": 35,
                     "topics": [
                       "behavior",
                       "kitchen",
@@ -3013,7 +3013,7 @@
                     "open_issues": 1,
                     "owner": "ekazakos",
                     "repo": "auditory-slow-fast",
-                    "stars": 73,
+                    "stars": 72,
                     "topics": [
                       "action-recognition",
                       "audio-recognition",
@@ -4471,7 +4471,7 @@
                     "open_issues": 14,
                     "owner": "owenzlz",
                     "repo": "EgoHOS",
-                    "stars": 155,
+                    "stars": 156,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T01:08:37.430Z"
@@ -5926,7 +5926,7 @@
                     "open_issues": 0,
                     "owner": "amathislab",
                     "repo": "EPFL-Smart-Kitchen",
-                    "stars": 34,
+                    "stars": 35,
                     "topics": [
                       "behavior",
                       "kitchen",
@@ -6361,7 +6361,7 @@
                 "open_issues": 0,
                 "owner": "amathislab",
                 "repo": "EPFL-Smart-Kitchen",
-                "stars": 34,
+                "stars": 35,
                 "topics": [
                   "behavior",
                   "kitchen",
@@ -6696,7 +6696,7 @@
                 "open_issues": 0,
                 "owner": "amathislab",
                 "repo": "EPFL-Smart-Kitchen",
-                "stars": 34,
+                "stars": 35,
                 "topics": [
                   "behavior",
                   "kitchen",
@@ -6884,7 +6884,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T07:53:45.507Z",
+    "last_updated": "2026-12-02T14:37:03.427Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of egocentric (first-person) vision and related area resources",
